@@ -19,9 +19,11 @@
       --color-page-2: #FFFFFF;
       --color-button-nav: #EDEDED;
       --color-button-border-hover: #0D87DE;
-      --color-button-hover-2: #0D4A76;
+      --color-button-hover: #0D4A76;
       --color-button-disabled: #436D8C;
       --color-text-colour: #6672C4;
+      --color-button-hover-2: #CDCDCD;
+      --color-highlight: #FDF090;
 
        /* colour roles */
       --color-text: var(--color-on-light);

@@ -10,7 +10,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
 </head>
 
-<body>
+<body class="min-h-screen bg-page-1 font-sans text-on-light">
 
     <!-- D-Fly navbar -->
     <header class="bg-blue">
@@ -26,13 +26,13 @@
 
             <div class="flex flex-wrap items-center gap-x-6 gap-y-3 text-base font-semibold text-on-dark"
             >
-                <a href="index.html" class="hover:text-button-hover-2">Home</a>
-                <a href="index.html" class="hover:text-button-hover-2">About Us</a>
-                <a href="index.html" class="hover:text-button-hover-2">Book</a>
-                <a href="index.html" class="hover:text-button-hover-2">Manage</a>
-                <a href="index.html" class="hover:text-button-hover-2">Travel Info</a>
-                <a href="index.html" class="hover:text-button-hover-2">Explore</a>
-                <a href="index.html" class="hover:text-button-hover-2">How It Works</a>
+                <a href="index.html" class="hover:text-button-hover">Home</a>
+                <a href="index.html" class="hover:text-button-hover">About Us</a>
+                <a href="index.html" class="hover:text-button-hover">Book</a>
+                <a href="index.html" class="hover:text-button-hover">Manage</a>
+                <a href="index.html" class="hover:text-button-hover">Travel Info</a>
+                <a href="index.html" class="hover:text-button-hover">Explore</a>
+                <a href="index.html" class="hover:text-button-hover">How It Works</a>
 
                 <a
                     href="index.html"
@@ -66,49 +66,67 @@
         </nav>
     </header>
 
-    <!-- First Screen -->
-    <main class="mx-auto max-w-7xl px-4 py-8 md:px-8 md:py-12">
+    <!-- First Hero Screen -->
+    <main class="w-full bg-page-1">
         
-        <section class="flex flex-col gap-6">
-            <h1 class="max-w-64 text-mobile-heading font-bold leading-snug text-on-light md:max-w-md md:text-desktop-heading">
-                In need of a fast and seamless flight booking?
-                Find your dream holiday with us
-            </h1>
+        <section
+            class="min-h-64 border-b-4 border-button-border-hover bg-cover bg-center bg-no-repeat md:min-h-96"
+            style="background-image: url(assets/holiday.jpg);"
+            >
+
+            <div class="mx-auto max-w-7xl px-6 py-8">
+                <div class="max-w-md rounded-4xl bg-highlight p-6">
+                    <h1 class="text-mobile-heading leading-snug text-on-light">
+                        <strong>
+                            In need of a fast and seamless flight booking?
+                        </strong>
+                            Find your dream holiday with us 
+                    </h1>
+                </div>
+            </div>
+        </section>
+
+        <section class="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 px-6 py-3 md:flex-row md:items-center">
+
+            <div>
+                <h2 class="text-mobile-heading font-bold text-on-light">
+                    Let us help you book your flight!
+                </h2>
+
+                <p class="mt-20 text-lg text-on-light">
+                    You are booking a round trip<br>
+                    flying from <strong>Dublin</strong>
+                    to <strong>Barcelona</strong>
+                </p>
+            </div>
+
+            <img
+                src="assets/passenger.jpg"
+                alt="Passenger reading in plane"
+                class="size-40 rounded-full object-cover md:size-86"
+            >
+
         </section>
 
         <section
-        aria-label="Search for flights"
-        class="relative z-10 mx-auto -mt-12 max-w-7xl px-5 pb-8 md:-mt-20"
+            aria-label="Search for flights"
+            class="mx-auto mt-2 max-w-7xl px-6 pb-20"
         >
 
-            <div class="flex w-fit max-w-full mt-80 overflow-hidden rounded-t-xl border border-button-border bg-page-2">
+            <div class="flex w-fit max-w-full">
 
                 <button
                     type="button"
-                    class="border-r border-button-border bg-page-2 px-5 py-3 font-bold text-ink-deep"
+                    class="rounded-t-3xl border-4 border-button-border bg-page-2 px-5 py-3 font-bold text-ink-deep"
                 >
                     Flight ✈
-                </button>
-
-                <button 
-                    type="button"
-                    class="border-r border-button-border bg-page-2 px-7 py-3 text-ink-deep"
-                >
-                Hotel
-                </button>
-
-                <button
-                    type="button"
-                    class="border-r border-button-border bg-page-2 px-9 py-3 text-ink-deep"
-                >
-                Car
                 </button>
             </div>
 
             <form 
                 action="#"
                 method="get"
-                class="border border-button-border bg-page-2 p-4 shadow-sm md:p-6"
+                class="rounded-lg border-2 border-button-border bg-page-2 p-4 md:p-6"
                 >
             
                 <fieldset class="mb-5">
@@ -125,10 +143,13 @@
                             Multi City?
                         </label>
                     </div>
+                    <h2 class="mb-6 mt-6 text-xl font-bold text-on-light">
+                        Select your departure and destination
+                    </h2>
                 </fieldset>
 
                 <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
-                    <label class="flex min-w-0 flex-col gap-1 border border-border p-3">
+                    <label class=" border-3 rounded-lg flex min-w-0 flex-col gap-1 border-border p-3">
                         <span class="text-sm text-on-light">Fly from</span>
                         <input
                             type="text"
@@ -138,7 +159,7 @@
                             />
                     </label>
 
-                    <label class="flex min-w-0 flex-col gap-1 border border-border p-3">
+                    <label class=" border-3 rounded-lg flex min-w-0 flex-col gap-1 border-border p-3">
                         <span class="text-sm text-on-light">Fly to</span>
                         <input
                             type="text"
@@ -147,82 +168,104 @@
                             class="w-full min-w-0 text-sm font-bold text-ink-deep focus-visible:outline-2 focus-visible:outline-ink"
                             />
                     </label>
-
-                    <label class="flex min-w-0 flex-col gap-1 border border-border p-3">
-                        <span class="text-sm text-on-light">Departure date</span>
-                        <input
-                            type="date"
-                            name="departure"
-                            class="w-full min-w-0 text-sm font-bold text-ink-deep focus-visible:outline-2 focus-visible:outline-ink"
-                            />
-                    </label>
-
-                    <label class="flex min-w-0 flex-col gap-1 border border-border p-3">
-                        <span class="text-sm text-on-light">Return date</span>
-                        <input
-                            type="date"
-                            name="return"
-                            class="w-full min-w-0 text-sm font-bold text-ink-deep focus-visible:outline-2 focus-visible:outline-ink"
-                            />
-                    </label>
                 </div>
-
-                <div class="mt-3 flex flex-col gap-3 sm:flex-row">
-                    <label class="flex flex-col min-w-0 gap-1 border border-border p-3 ">
-                        <span class="text-sm text-on-light">How many passengers?</span>
-                        <select 
-                            name="passengers"
-                            class="bg-page-2 text-sm font-bold text-ink-deep"
-                            >
-                            <option value="1">1 Adult</option>
-                            <option value="2">2 Adults</option>
-                            <option value="3">3 Adults</option>
-                            <option value="4">4 Adult</option>
-                        </select>
-                    </label>
 
                     <button
                         type="submit"
-                        class="min-h-12 bg-blue px-6 py-3 font-bold text-on-dark hover:bg-button-hover-2 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink"
+                        class="min-h-12 rounded-lg bg-button-border-hover px-8 py-4 text-lg font-bold text-page-2 hover:bg-button-hover focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink-deep"
                         >
-                        Search Available Flights
+                        Find available dates
                     </button>
-                </div>
             </form>
         </section>
 
         <section class="mx-auto max-w-7xl px-5 pb-12">
 
-            <p class="mb-5 max-w-2xl text-body font-semibold text-ink-deep">
-                If at any point you're confused with the booking process
-                or come across a problem you can't solve, contact one
-                of our three support lines below.
-            </p>
+            <p class="mt-20 text-lg text-on-light">
+                    Stuck or lost?<br>
+                    We are here to help
+                </p>
 
-            <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
+            <div class="grid grid-cols-1 gap-4 md:grid-cols-3 pt-24">
 
-                <div class="border border-button-border bg-page-2 p-4">
+                <div class="border-3 rounded-lg border-button-border bg-page-2 p-4">
                     <h2 class="font-bold text-ink-deep">Our help is available</h2>
-                    <p class="text-sm text-ink">Call +353 89 221 7732</p>
+                    <p class="text-sm text-text-colour">Call +353 89 221 7732</p>
                 </div>
 
-                <div class="border border-button-border bg-page-2 p-4">
+                <div class="border-3 rounded-lg border-button-border bg-page-2 p-4">
                     <h2 class="font-bold text-ink-deep">International flight info</h2>
-                    <p class="text-sm text-ink">Call +353 83 811 5602</p>
+                    <p class="text-sm text-text-colour">Call +353 83 811 5602</p>
                 </div>
 
-                <div class="border border-button-border bg-page-2 p-4">
+                <div class="border-3 rounded-lg border-button-border bg-page-2 p-4">
                     <h2 class="font-bold text-ink-deep">Request for a refund</h2>
-                    <p class="text-sm text-ink">Call +353 64 835 9917</p>
+                    <p class="text-sm text-text-colour">Call +353 64 835 9917</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="w-full bg-page-2">
+
+            <div class="mx-auto max-w-7xl px-6 py-8">               
+                <h2 class="text-mobile-heading font-bold text-on-light py-20">
+                    Explore newest deals and offers
+                </h2>
+
+                <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+                    <div class="border-4 rounded-lg border-button-border bg-page-2 p-4">
+                        <img
+                            src="assets/edinburgh.avif"
+                            class="border-4 rounded-lg pb-2"
+                        >
+                        <h3 class="font-bold text-on-light">Dublin to Edinburgh</h3>
+                        <div class="py-6">
+                            <p class="text-sm text-on-light">15, Nov - 23, Nov</p>
+                            <p class="text-sm text-on-light">Priced at €90</p>
+                        </div>
+                    </div>
+
+                    <div class="border-4 rounded-lg border-button-border bg-page-2 p-4">
+                        <img
+                            src="assets/la.jpg"
+                            class="border-4 rounded-lg pb-2"
+                        >
+                        <h3 class="font-bold text-ink-deep">Dublin to Los Angeles</h3>
+                        <div class="py-6">
+                            <p class="text-sm text-text-colour">12, Jan - 25, Jan</p>
+                            <p class="text-sm text-on-light">Priced at €260</p>
+                        </div>
+                    </div>
+
+                    <div class="border-4 rounded-lg border-button-border bg-page-2 p-4">
+                        <img
+                            src="assets/amsterdam.webp"
+                            class="border-4 rounded-lg pb-2"
+                        >
+                        <h3 class="font-bold text-ink-deep">Dublin to Amsterdam</h3>
+                        <div class="py-6">
+                            <p class="text-sm text-text-colour">3, Dec - 9, Dec</p>
+                            <p class="text-sm text-on-light">Priced at €115</p>
+                        </div>
+                    </div>
+
+                    <div class="border-4 rounded-lg border-button-border bg-page-2 p-4">
+                        <img
+                            src="assets/Marbella.jpg"
+                            class="border-4 rounded-lg pb-2"
+                        >
+                        <h3 class="font-bold text-ink-deep">Dublin to Marbella</h3>
+                        <div class="py-6">
+                            <p class="text-sm text-text-colour">11, Feb - 20, Feb</p>
+                            <p class="text-sm text-on-light">Priced at €200</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
     </main>
 
     <footer class="p-4">
-        <div class="mx-auto max-w-5xl">
-
-        </div>
     </footer>
 
 </body>
