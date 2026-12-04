@@ -14,30 +14,23 @@
 
     <!-- D-Fly navbar -->
     <header class="bg-blue">
-        <nav
-            aria-label="Main navigation"
-            class="mx-auto flex w-full max-w-7xl flex-wrap items-center justify-between gap-5 px-5 py-6"
-        >
+        <nav class="mx-auto flex w-full max-w-7xl flex-wrap items-center gap-5 px-5 py-6">
             <a href="index.html" 
-                class="flex items-center gap-2 font-bold text-on-dark no-underline text-3xl md:text-4xl focus-visible:outline-2 focus-visible:outline-offset-4"
+                class="flex flex-1 gap-2 font-bold text-on-dark no-underline text-3xl md:text-4xl focus-visible:outline-2 focus-visible:outline-offset-4"
                 >
-                D-Fly <span aria-hidden="true">✈</span>
+                D-Fly <span aria-hidden="true"></span>
             </a>
 
-            <div class="flex flex-wrap items-center gap-x-6 gap-y-3 text-base font-semibold text-on-dark"
-            >
+            <div class="flex items-center justify-center gap-x-6 gap-y-3 font-semibold text-on-dark">
                 <a href="index.html" class="hover:text-button-hover">Home</a>
                 <a href="index.html" class="hover:text-button-hover">About Us</a>
                 <a href="index.html" class="hover:text-button-hover">Book</a>
                 <a href="index.html" class="hover:text-button-hover">Manage</a>
                 <a href="index.html" class="hover:text-button-hover">Travel Info</a>
                 <a href="index.html" class="hover:text-button-hover">Explore</a>
-                <a href="index.html" class="hover:text-button-hover">How It Works</a>
 
-                <a
-                    href="index.html"
-                    class="flex items-center gap-2 rounded-md border-2 border-on-dark px-3 py-2 text-on-dark no-underline hover:bg-purple hover:border-on-light focus-visible:outline-2 focus-visible:outline-offset-4"
-                >
+                <a href="index.html"
+                    class="flex items-center gap-2 rounded-md border-2 border-on-dark px-3 py-2 text-on-dark no-underline hover:bg-purple hover:border-on-light focus-visible:outline-2 focus-visible:outline-offset-4">
                     Your Account
                     <svg
                         xmlns="http://www.w3.org/2000/svg"
@@ -57,13 +50,20 @@
                 </a>
 
                 <button
-                type="button"
-                class="flex items-center gap-2 rounded-md border-2 border-on-light bg-purple px-3 py-2 text-on-dark hover:bg-on-light focus-visible:outline-2 focus-visible:outline-offset-4"
-                >
-                Your Language ⌄
+                type="button" data-theme-toggle aria-pressed="false" 
+                class="btn flex items-center gap-2 rounded-md border-2 border-on-light bg-purple px-3 py-2 text-on-dark hover:bg-on-light focus-visible:outline-2 focus-visible:outline-offset-4">
+                Dark Mode
                 </button>
             </div>
         </nav>
+        <script>
+            try {
+                var saved = localStorage.getItem("theme");
+                document.documentElement.dataset.theme = saved === "dark" ? "dark" : "light";
+                } catch (e) {
+                document.documentElement.dataset.theme = "light";
+            }
+        </script>
     </header>
 
     <!-- First Hero Screen -->
@@ -88,6 +88,11 @@
 
         <section class="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 px-6 py-3 md:flex-row md:items-center">
 
+            <img
+                src="assets/passenger.jpg"
+                alt="Passenger reading in plane"
+                class="size-40 rounded-full object-cover md:size-36">
+
             <div>
                 <h2 class="text-mobile-heading font-bold text-on-light">
                     Let us help you book your flight!
@@ -99,12 +104,6 @@
                     to <strong>Barcelona</strong>
                 </p>
             </div>
-
-            <img
-                src="assets/passenger.jpg"
-                alt="Passenger reading in plane"
-                class="size-40 rounded-full object-cover md:size-86"
-            >
 
         </section>
 
@@ -119,7 +118,7 @@
                     type="button"
                     class="rounded-t-3xl border-4 border-button-border bg-page-2 px-5 py-3 font-bold text-ink-deep"
                 >
-                    Flight ✈
+                    Flight 
                 </button>
             </div>
 
@@ -243,8 +242,7 @@
 
                         <button
                             type="button"
-                            class="rounded-lg bg-blue px-3 py-3 text-sm font-semibold text-on-dark hover:bg-button-hover"
-                        >
+                            class="rounded-lg bg-blue px-3 py-3 text-sm font-semibold text-on-dark hover:bg-button-hover">
                         Book Now
                         </button>
                     </div>
@@ -292,7 +290,7 @@
                 <div class="mx-auto max-w-7xl px-6 py-2"> 
                     <div class="mb-6 flex flex-wrap items-center justify-between gap-4">
                         <h2 class="text-mobile-heading font-bold text-on-light py-20">
-                        Our latest news
+                        D-Fly Updates
                         </h2>
 
                         <button
@@ -314,9 +312,8 @@
                                 <p class="text-sm text-on-light">Recent feedback helped navigation design increase in user-friendly design.</p>
                                 <button 
                                     type="button"
-                                    class="mt-auto rounded-md bg-blue px-3 py-2 text-sm font-semibold text-page-2 hover:bg-button-hover"
-                                >
-                                Read more
+                                    class="mt-auto rounded-md bg-blue px-3 py-2 text-sm font-semibold text-page-2 hover:bg-button-hover">
+                                    Read more
                                 </button>
                             </div>
                         </div>
@@ -324,8 +321,7 @@
                         <div class="flex flex-col gap-3 rounded-xl border-4 border-button-border bg-page-2 p-3 sm:flex-row">
                             <img
                                 src="assets/security.jpg"
-                                class="h-56 w-full rounded-xl object-cover sm:h-auto sm:w-[45%] sm:shrink-0"
-                            >
+                                class="h-56 w-full rounded-xl object-cover sm:h-auto sm:w-[45%] sm:shrink-0">
                             <div class="flex min-0-w flex-1 flex-col items-start gap-2">
                                 <h3 class="text-xl font-bold text-on-light">Navigation of certain city accommodation made 50% easier.</h3>
                                 <p class="text-sm text-on-light">Recent feedback helped navigation design increase in user-friendly design.</p>
@@ -341,9 +337,8 @@
                 </div>
             </section>
     </main>
-
     <footer class="p-4">
     </footer>
-
+    <script src="assets/theme.js" defer></script>
 </body>
 </html>
