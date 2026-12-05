@@ -13,7 +13,7 @@
 <body>
 
     <!-- D-Fly navbar -->
-    <header class="flex w-full flex-col gap-4 px-4 py-4 xl:min-h-20 xl:flex-row xl:py-2 bg-blue">
+    <header class="flex w-full gap-4 px-4 py-4 xl:min-h-20 xl:flex-row xl:py-2 bg-blue">
         <a class="flex gap-3 items-center ml-28">
             <h1 class="font-semibold text-on-dark text-3xl md:text-4xl"> D-Fly</h1>
             <img src="icons/plane.svg" alt="" class="size-12">
@@ -60,7 +60,7 @@
         </section>
 
         <section class="flex mx-auto md:flex-row max-w-7xl items-start gap-6 px-6 py-3 md:items-center mt-15">
-            <img src="assets/passenger.jpg" alt="Passenger reading in plane" class="size-40 rounded-full object-cover md:size-28">
+            <img src="assets/passenger.jpg" alt="" class="size-40 rounded-full object-cover md:size-28">
             <div>
                 <h2 class="text-mobile-heading font-bold text-on-light">
                     Let us help you book your flight!
@@ -109,27 +109,27 @@
             </h2>
             <p class="mt-2 text-lg text-on-light">Choose the phone number for the help you need.</p>
 
-            <div class="grid grid-cols-1 gap-4 md:grid-cols-3 pt-8">
+            <div class="grid grid-cols-3 gap-4 md:grid-cols-3 pt-8">
                 <div class="flex items-center gap-3 border-2 rounded-lg border-blue bg-page-2 p-4">
-                    <img src="icons/chat.svg" alt="" class="flex size-4">
+                    <img src="icons/chat.svg" alt="" class="flex size-9">
                     <div>
-                        <p class="font-semibold text-ink-deep">Our help is available</h2>
+                        <p class="font-semibold text-ink-deep">Our help is available</p>
                         <p class="font-semibold text-text-colour">Call +353 89 221 7732</p>
                     </div>
                 </div>
 
                 <div class="flex items-center gap-3 border-2 rounded-lg border-blue bg-page-2 p-4">
-                    <img src="icons/plane2.svg" alt="" class="flex size-4">
+                    <img src="icons/plane2.svg" alt="" class="flex size-9">
                     <div>
-                        <p class="font-semibold text-ink-deep">International flight info</h2>
+                        <p class="font-semibold text-ink-deep">International flight info</p>
                         <p class="font-semibold text-text-colour">Call +353 83 811 5602</p>
                     </div>
                 </div>
 
                 <div class="flex items-center gap-3 border-2 rounded-lg border-blue bg-page-2 p-4">
-                    <img src="icons/money.svg" alt="" class="flex size-4">
+                    <img src="icons/money.svg" alt="" class="flex size-9">
                     <div>
-                        <p class="font-semibold text-ink-deep">Request for a refund</h2>
+                        <p class="font-semibold text-ink-deep">Request for a refund</p>
                         <p class="font-semibold text-text-colour">Call +353 64 835 9917</p>
                     </div>
                 </div>
@@ -142,25 +142,31 @@
             </h2>
             <p class="mt-2 text-lg text-on-light">Have your airports and preferred travel dates in mind before you start.</p>
 
-            <div class="grid grid-cols-1 gap-4 md:grid-cols-3 pt-8">
-                <div class="flex items-center gap-3 border-2 rounded-lg border-blue bg-page-2 p-4">
-                    <div>
-                        <h2 class="font-semibold text-ink-deep">Our help is available</h2>
-                        <p class="font-semibold text-text-colour">Call +353 89 221 7732</p>
+            <div class="grid grid-cols-3 gap-4 md:grid-cols-3 pt-8">
+                <div class="items-center gap-3">
+                    <div class="border-2 rounded-lg border-button-border bg-page-2 p-4">
+                        <img src="icons/checklist.svg" alt="" class="">
+                        <p class="font-semibold text-button-hover">Step 1</p>
+                        <h3 class="font-semibold text-lg text-on-light py-4">Choose a trip type</h3>
+                        <p class="font-medium text-on-light">Pick one way, round trip, or <br> multi-city.</p>
                     </div>
                 </div>
 
-                <div class="flex items-center gap-3 border-2 rounded-lg border-blue bg-page-2 p-4">
-                    <div>
-                        <h2 class="font-semibold text-ink-deep">International flight info</h2>
-                        <p class="font-semibold text-text-colour">Call +353 83 811 5602</p>
+                <div class="items-center gap-3">
+                    <div class="border-2 rounded-lg border-button-border bg-page-2 p-4">
+                        <img src="icons/location.svg" alt="" class="">
+                        <p class="font-semibold text-button-hover">Step 2</p>
+                        <h3 class="font-semibold text-lg text-on-light py-4">Choose your airports</h3>
+                        <p class="font-medium text-on-light">Select where you’ll fly from <br> and where you’ll fly to.</p>
                     </div>
                 </div>
 
-                <div class="flex items-center gap-3 border-2 rounded-lg border-blue bg-page-2 p-4">
-                    <div>
-                        <h2 class="font-semibold text-ink-deep">Request for a refund</h2>
-                        <p class="font-semibold text-text-colour">Call +353 64 835 9917</p>
+                <div class="items-center gap-3">
+                    <div class="border-2 rounded-lg border-button-border bg-page-2 p-4">
+                        <img src="icons/calendar.svg" alt="" class="">
+                        <p class="font-semibold text-button-hover">Step 3</p>
+                        <h3 class="font-semibold text-lg text-on-light py-4">Find available dates</h3>
+                        <p class="font-medium text-on-light">Select Find available dates, <br> then review the options.</p>
                     </div>
                 </div>
             </div>
@@ -309,7 +315,8 @@
                 </div>
             </section>
     </main> -->
-    <footer class="p-4">
+    <footer class="flex w-full px-4 py-4 xl:min-h-20 xl:flex-row xl:py-2 bg-blue">
+
     </footer>
     <script src="assets/theme.js" defer></script>
 </body>
