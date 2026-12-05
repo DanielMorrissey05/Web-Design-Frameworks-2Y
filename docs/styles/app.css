@@ -31,17 +31,18 @@
       --color-background: var(--color-page-1);
       --color-accent: var(--color-blue);
 
-      /* typography styles */
+      /* typography */
       --text-h1: 8.5rem;
       --text-h2: 6.75rem;
       --text-h3: 5.5rem;
       --text-h4: 4.375rem;
+      --text-h5: 3.5rem;
 
       /* fonts */
       --font-sans: "Inter", sans-serif;
       --font-display: "Inter", sans-serif;
 
-      /* for responsive layout */
+      /* responsive layout */
       --text-body: 1rem;
       --text-nav: 0.875rem;
       --text-button: 1rem;

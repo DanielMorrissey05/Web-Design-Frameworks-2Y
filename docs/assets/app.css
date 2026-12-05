@@ -12,8 +12,6 @@
     --container-7xl: 80rem;
     --text-sm: 0.875rem;
     --text-sm--line-height: calc(1.25 / 0.875);
-    --text-base: 1rem;
-    --text-base--line-height: calc(1.5 / 1);
     --text-lg: 1.125rem;
     --text-lg--line-height: calc(1.75 / 1.125);
     --text-xl: 1.25rem;
@@ -50,6 +48,7 @@
     --color-button-hover-2: #CDCDCD;
     --color-highlight: #FDF090;
     --text-mobile-heading: 1.5rem;
+    --text-desktop-heading: 2rem;
   }
 }
 @layer base {
@@ -213,6 +212,9 @@
   .mt-6 {
     margin-top: calc(var(--spacing) * 6);
   }
+  .mt-12 {
+    margin-top: calc(var(--spacing) * 12);
+  }
   .mt-20 {
     margin-top: calc(var(--spacing) * 20);
   }
@@ -224,6 +226,21 @@
   }
   .mb-6 {
     margin-bottom: calc(var(--spacing) * 6);
+  }
+  .ml-2 {
+    margin-left: calc(var(--spacing) * 2);
+  }
+  .ml-6 {
+    margin-left: calc(var(--spacing) * 6);
+  }
+  .ml-20 {
+    margin-left: calc(var(--spacing) * 20);
+  }
+  .ml-28 {
+    margin-left: calc(var(--spacing) * 28);
+  }
+  .ml-30 {
+    margin-left: calc(var(--spacing) * 30);
   }
   .flex {
     display: flex;
@@ -237,9 +254,13 @@
   .table {
     display: table;
   }
-  .size-20 {
-    width: calc(var(--spacing) * 20);
-    height: calc(var(--spacing) * 20);
+  .size-6 {
+    width: calc(var(--spacing) * 6);
+    height: calc(var(--spacing) * 6);
+  }
+  .size-12 {
+    width: calc(var(--spacing) * 12);
+    height: calc(var(--spacing) * 12);
   }
   .size-40 {
     width: calc(var(--spacing) * 40);
@@ -253,12 +274,6 @@
   }
   .min-h-64 {
     min-height: calc(var(--spacing) * 64);
-  }
-  .min-h-screen {
-    min-height: 100vh;
-  }
-  .w-fit {
-    width: fit-content;
   }
   .w-full {
     width: 100%;
@@ -332,20 +347,11 @@
   .gap-4 {
     gap: calc(var(--spacing) * 4);
   }
-  .gap-5 {
-    gap: calc(var(--spacing) * 5);
-  }
   .gap-6 {
     gap: calc(var(--spacing) * 6);
   }
-  .gap-x-3 {
-    column-gap: calc(var(--spacing) * 3);
-  }
-  .gap-x-6 {
-    column-gap: calc(var(--spacing) * 6);
-  }
-  .gap-y-3 {
-    row-gap: calc(var(--spacing) * 3);
+  .gap-8 {
+    gap: calc(var(--spacing) * 8);
   }
   .rounded {
     border-radius: 0.25rem;
@@ -385,24 +391,14 @@
     border-style: var(--tw-border-style);
     border-width: 4px;
   }
-  .border-b-4 {
-    border-bottom-style: var(--tw-border-style);
-    border-bottom-width: 4px;
-  }
   .border-border {
     border-color: var(--color-border);
   }
   .border-button-border {
     border-color: var(--color-button-border);
   }
-  .border-button-border-hover {
-    border-color: var(--color-button-border-hover);
-  }
   .border-on-dark {
     border-color: var(--color-on-dark);
-  }
-  .border-on-light {
-    border-color: var(--color-on-light);
   }
   .bg-blue {
     background-color: var(--color-blue);
@@ -488,16 +484,12 @@
   .pb-20 {
     padding-bottom: calc(var(--spacing) * 20);
   }
-  .font-sans {
-    font-family: var(--font-sans);
+  .text-left {
+    text-align: left;
   }
   .text-3xl {
     font-size: var(--text-3xl);
     line-height: var(--tw-leading, var(--text-3xl--line-height));
-  }
-  .text-base {
-    font-size: var(--text-base);
-    line-height: var(--tw-leading, var(--text-base--line-height));
   }
   .text-lg {
     font-size: var(--text-lg);
@@ -510,6 +502,9 @@
   .text-xl {
     font-size: var(--text-xl);
     line-height: var(--tw-leading, var(--text-xl--line-height));
+  }
+  .text-desktop-heading {
+    font-size: var(--text-desktop-heading);
   }
   .text-mobile-heading {
     font-size: var(--text-mobile-heading);
@@ -552,8 +547,8 @@
     outline-width: 1px;
   }
   @media (hover: hover) {
-    .hover\:border-on-light:hover {
-      border-color: var(--color-on-light);
+    .hover\:border-button-hover:hover {
+      border-color: var(--color-button-hover);
     }
     .hover\:bg-button-hover:hover {
       background-color: var(--color-button-hover);
@@ -607,21 +602,9 @@
     }
   }
   @media (width >= 48rem) {
-    .md\:size-26 {
-      width: calc(var(--spacing) * 26);
-      height: calc(var(--spacing) * 26);
-    }
     .md\:size-36 {
       width: calc(var(--spacing) * 36);
       height: calc(var(--spacing) * 36);
-    }
-    .md\:size-46 {
-      width: calc(var(--spacing) * 46);
-      height: calc(var(--spacing) * 46);
-    }
-    .md\:size-86 {
-      width: calc(var(--spacing) * 86);
-      height: calc(var(--spacing) * 86);
     }
     .md\:min-h-96 {
       min-height: calc(var(--spacing) * 96);
@@ -652,6 +635,17 @@
     }
     .lg\:grid-cols-4 {
       grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+  @media (width >= 80rem) {
+    .xl\:min-h-20 {
+      min-height: calc(var(--spacing) * 20);
+    }
+    .xl\:flex-row {
+      flex-direction: row;
+    }
+    .xl\:py-2 {
+      padding-block: calc(var(--spacing) * 2);
     }
   }
 }

@@ -10,51 +10,33 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
 </head>
 
-<body class="min-h-screen bg-page-1 font-sans text-on-light">
+<body>
 
     <!-- D-Fly navbar -->
-    <header class="bg-blue">
-        <nav class="mx-auto flex w-full max-w-7xl flex-wrap items-center gap-5 px-5 py-6">
-            <a href="index.html" 
-                class="flex flex-1 gap-2 font-bold text-on-dark no-underline text-3xl md:text-4xl focus-visible:outline-2 focus-visible:outline-offset-4"
-                >
-                D-Fly <span aria-hidden="true"></span>
+    <header class="flex w-full flex-col gap-4 px-4 py-4 xl:min-h-20 xl:flex-row xl:py-2 bg-blue">
+        <a class="flex gap-3 items-center ml-28">
+            <h1 class="font-semibold text-on-dark text-3xl md:text-4xl"> D-Fly</h1>
+            <img src="icons/plane.svg" alt="" class="size-12">
+        </a>
+
+        <nav class="flex flex-1 flex-wrap gap-8 justify-center items-center">
+            <a href="#" class="flex items-center font-semibold text-on-dark hover:text-button-hover">Home</a>
+            <a href="#" class="flex items-center font-semibold text-on-dark hover:text-button-hover">About Us</a>
+            <a href="#" class="flex items-center font-semibold text-on-dark hover:text-button-hover">Book</a>
+            <a href="#" class="flex items-center font-semibold text-on-dark hover:text-button-hover">Manage</a>
+            <a href="#" class="flex items-center font-semibold text-on-dark hover:text-button-hover">Travel Info</a>
+            <a href="#" class="flex items-center font-semibold text-on-dark hover:text-button-hover">Explore</a>
+
+            <a class="flex items-center gap-2 rounded-md border-2 border-on-dark px-3 py-2 text-on-dark no-underline hover:bg-purple hover:border-button-hover">
+                <p class="font-semibold text-on-dark">Your Account</p>
+                <img src="icons/user.svg" alt="" class="size-6">
             </a>
 
-            <div class="flex items-center justify-center gap-x-6 gap-y-3 font-semibold text-on-dark">
-                <a href="index.html" class="hover:text-button-hover">Home</a>
-                <a href="index.html" class="hover:text-button-hover">About Us</a>
-                <a href="index.html" class="hover:text-button-hover">Book</a>
-                <a href="index.html" class="hover:text-button-hover">Manage</a>
-                <a href="index.html" class="hover:text-button-hover">Travel Info</a>
-                <a href="index.html" class="hover:text-button-hover">Explore</a>
-
-                <a href="index.html"
-                    class="flex items-center gap-2 rounded-md border-2 border-on-dark px-3 py-2 text-on-dark no-underline hover:bg-purple hover:border-on-light focus-visible:outline-2 focus-visible:outline-offset-4">
-                    Your Account
-                    <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        width="22"
-                        height="24"
-                        viewBox="0 0 24 24"
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="3"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        aria-hidden="true"
-                    >
-                    <circle cx="12" cy="6" r="4"></circle>
-                    <path d="M4 21v-2a8 8 0 0 1 16 0v2"></path>
-                    </svg>
-                </a>
-
-                <button
+            <button
                 type="button" data-theme-toggle aria-pressed="false" 
-                class="btn flex items-center gap-2 rounded-md border-2 border-on-light bg-purple px-3 py-2 text-on-dark hover:bg-on-light focus-visible:outline-2 focus-visible:outline-offset-4">
+                class="btn flex items-center gap-2 rounded-md border-2 border-on-dark bg-purple px-3 py-2 text-on-dark hover:bg-on-light hover:border-button-hover">
                 Dark Mode
-                </button>
-            </div>
+            </button>
         </nav>
         <script>
             try {
@@ -66,59 +48,33 @@
         </script>
     </header>
 
-    <!-- First Hero Screen -->
-    <main class="w-full bg-page-1">
-        
-        <section
-            class="min-h-64 border-b-4 border-button-border-hover bg-cover bg-center bg-no-repeat md:min-h-96"
-            style="background-image: url(assets/holiday.jpg);"
-            >
-
+    <!-- Hero Screen -->
+    <main>
+        <!--Booking a flight-->
+        <section class="min-h-64 bg-cover bg-center bg-no-repeat md:min-h-96" style="background-image: url(assets/holiday.jpg);">
             <div class="mx-auto max-w-7xl px-6 py-8">
                 <div class="max-w-md rounded-4xl bg-highlight p-6">
-                    <h1 class="text-mobile-heading leading-snug text-on-light">
-                        <strong>
-                            In need of a fast and seamless flight booking?
-                        </strong>
-                            Find your dream holiday with us 
-                    </h1>
+                    <h2 class="text-mobile-heading leading-snug text-on-light"><strong>In need of a fast and seamless flight booking?</strong> Find your dream holiday with us</h2>
                 </div>
             </div>
         </section>
 
-        <section class="mx-auto flex max-w-7xl flex-col items-start justify-between gap-6 px-6 py-3 md:flex-row md:items-center">
-
-            <img
-                src="assets/passenger.jpg"
-                alt="Passenger reading in plane"
-                class="size-40 rounded-full object-cover md:size-36">
-
+        <section class="mx-auto max-w-7xl items-start gap-6 px-6 py-3 md:flex-row md:items-center">
+            <img src="assets/passenger.jpg" alt="Passenger reading in plane" class="size-40 rounded-full object-cover md:size-36">
             <div>
-                <h2 class="text-mobile-heading font-bold text-on-light">
+                <h2 class="text-mobile-heading font-bold text-on-light justify-start">
                     Let us help you book your flight!
                 </h2>
-
-                <p class="mt-20 text-lg text-on-light">
-                    You are booking a round trip<br>
-                    flying from <strong>Dublin</strong>
-                    to <strong>Barcelona</strong>
-                </p>
+                <p class="mt-20 text-lg text-on-light">You are booking a round trip<br>flying from <strong>Dublin</strong> to <strong>Barcelona</strong></p>
             </div>
-
         </section>
+    </main>
+        <!--<section class="mx-auto mt-2 max-w-7xl px-6 pb-20">
 
-        <section
-            aria-label="Search for flights"
-            class="mx-auto mt-2 max-w-7xl px-6 pb-20"
-        >
-
-            <div class="flex w-fit max-w-full">
-
-                <button
-                    type="button"
-                    class="rounded-t-3xl border-4 border-button-border bg-page-2 px-5 py-3 font-bold text-ink-deep"
-                >
+            <div class="flex max-w-full">
+                <button type="button" class="rounded-t-3xl border-4 border-button-border bg-page-2 px-5 py-3 font-bold text-ink-deep">
                     Flight 
+                    <img src="icons/plane.svg">
                 </button>
             </div>
 
@@ -129,22 +85,20 @@
                 >
             
                 <fieldset class="mb-5">
-                    <div class="flex flex-wrap gap-0.5 text-sm text-ink-deep">
+                    <div class="flex flex-wrap gap-0.5 text-sm text-on-light">
                         <label class="flex items-center gap-2 rounded-full bg-button-nav px-3 py-2">
-                            One Way?
+                            Round-Trip?
                         </label>
 
                         <label class="flex items-center gap-2 rounded-full bg-button-nav px-3 py-2">
-                            Round-Trip?
+                            One?
                         </label>
 
                         <label class="flex items-center gap-2 rounded-full bg-button-nav px-3 py-2">
                             Multi City?
                         </label>
                     </div>
-                    <h2 class="mb-6 mt-6 text-xl font-bold text-on-light">
-                        Select your departure and destination
-                    </h2>
+                    <h1 class="mb-6 mt-6 text-xl font-bold text-on-light"> Choose your airports</h1>
                 </fieldset>
 
                 <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
@@ -169,21 +123,18 @@
                     </label>
                 </div>
 
-                    <button
-                        type="submit"
-                        class="min-h-12 rounded-lg bg-button-border-hover px-8 py-4 text-lg font-bold text-page-2 hover:bg-button-hover focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink-deep"
-                        >
+                    <button type="submit" class="min-h-12 rounded-lg bg-button-border-hover px-8 py-4 text-lg font-bold text-page-2 hover:bg-button-hover focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink-deep">
                         Find available dates
                     </button>
-            </form>
+                </form>
         </section>
 
         <section class="mx-auto max-w-7xl px-5 pb-12">
 
             <p class="mt-20 text-lg text-on-light">
-                    Stuck or lost?<br>
-                    We are here to help
-                </p>
+                Stuck or lost?<br>
+                We are here to help
+            </p>
 
             <div class="grid grid-cols-1 gap-4 md:grid-cols-3 pt-24">
 
@@ -336,7 +287,7 @@
                     </div>
                 </div>
             </section>
-    </main>
+    </main> -->
     <footer class="p-4">
     </footer>
     <script src="assets/theme.js" defer></script>
