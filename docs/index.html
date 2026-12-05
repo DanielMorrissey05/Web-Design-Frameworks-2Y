@@ -49,85 +49,124 @@
     </header>
 
     <!-- Hero Screen -->
-    <main>
+    <main class="bg-page-1">
         <!--Booking a flight-->
         <section class="min-h-64 bg-cover bg-center bg-no-repeat md:min-h-96" style="background-image: url(assets/holiday.jpg);">
-            <div class="mx-auto max-w-7xl px-6 py-8">
+            <div class="mx-auto max-w-7xl px-6 py-18">
                 <div class="max-w-md rounded-4xl bg-highlight p-6">
                     <h2 class="text-mobile-heading leading-snug text-on-light"><strong>In need of a fast and seamless flight booking?</strong> Find your dream holiday with us</h2>
                 </div>
             </div>
         </section>
 
-        <section class="mx-auto max-w-7xl items-start gap-6 px-6 py-3 md:flex-row md:items-center">
-            <img src="assets/passenger.jpg" alt="Passenger reading in plane" class="size-40 rounded-full object-cover md:size-36">
+        <section class="flex mx-auto md:flex-row max-w-7xl items-start gap-6 px-6 py-3 md:items-center mt-15">
+            <img src="assets/passenger.jpg" alt="Passenger reading in plane" class="size-40 rounded-full object-cover md:size-28">
             <div>
-                <h2 class="text-mobile-heading font-bold text-on-light justify-start">
+                <h2 class="text-mobile-heading font-bold text-on-light">
                     Let us help you book your flight!
                 </h2>
-                <p class="mt-20 text-lg text-on-light">You are booking a round trip<br>flying from <strong>Dublin</strong> to <strong>Barcelona</strong></p>
+                <p class="mt-2 text-lg text-on-light">You are booking a round trip flying from <strong>Dublin</strong> to <strong>Barcelona</strong></p>
+            </div>
+        </section>
+
+        <section class="mx-auto mt-16 max-w-7xl px-6">
+            <button type="button" class="flex w-40 items-center justify-start text-lg gap-1 rounded-t-3xl border-4 border-button-border bg-page-2 px-5 py-3 font-bold text-ink-deep">
+                Flight 
+                <img src="icons/plane.svg" alt="" class="size-7 ml-12">
+            </button>
+
+            <form action="#" class="rounded-sm border-button-border bg-page-2 p-4 md:p-6 w-full">
+                <fieldset>
+                    <div class="flex flex-wrap gap-0.5 text-lg font-bold text-on-light">
+                        <label class="flex items-center gap-2 rounded-md bg-page-1 px-3 py-5 hover:bg-button-hover hover:text-on-dark">Round-Trip?</label>
+                        <label class="flex items-center gap-2 rounded-md bg-page-1 px-3 py-5 hover:bg-button-hover hover:text-on-dark">One Way?</label>
+                        <label class="flex items-center gap-2 rounded-md bg-page-1 px-3 py-5 hover:bg-button-hover hover:text-on-dark">Multi City?</label>
+                    </div>
+                    <h2 class="mb-6 mt-6 text-xl font-bold text-on-light"> Choose your airports</h1>
+                    
+                    <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+                        <label class=" border-3 rounded-lg flex min-w-0 flex-col gap-1 border-blue p-3">
+                            <span class="text-sm font-semibold text-on-light">Fly from</span>
+                            <input type="text" name="from" placeholder="Choose an airport" class="w-full text-lg font-bold text-button-hover"/>
+                        </label>
+
+                        <label class=" border-3 rounded-lg flex min-w-0 flex-col gap-1 border-blue p-3">
+                            <span class="text-sm font-semibold text-on-light">Fly to</span>
+                            <input type="text" name="to" placeholder="Choose an airport" class="w-full text-lg font-bold text-button-hover"/>
+                        </label>
+
+                        <button type="submit" class="min-h-12 rounded-lg bg-blue px-6 py-8 text-2xl font-bold text-page-2 hover:bg-button-hover">
+                            Find available dates
+                        </button>
+                    </div>
+                </fieldset>
+            </form>
+        </section>
+
+        <section class="mx-auto mt-12 max-w-7xl">
+            <h2 class="text-mobile-heading font-bold text-on-light">
+                Talk to D-Fly
+            </h2>
+            <p class="mt-2 text-lg text-on-light">Choose the phone number for the help you need.</p>
+
+            <div class="grid grid-cols-1 gap-4 md:grid-cols-3 pt-8">
+                <div class="flex items-center gap-3 border-2 rounded-lg border-blue bg-page-2 p-4">
+                    <img src="icons/chat.svg" alt="" class="flex size-4">
+                    <div>
+                        <p class="font-semibold text-ink-deep">Our help is available</h2>
+                        <p class="font-semibold text-text-colour">Call +353 89 221 7732</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-3 border-2 rounded-lg border-blue bg-page-2 p-4">
+                    <img src="icons/plane2.svg" alt="" class="flex size-4">
+                    <div>
+                        <p class="font-semibold text-ink-deep">International flight info</h2>
+                        <p class="font-semibold text-text-colour">Call +353 83 811 5602</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-3 border-2 rounded-lg border-blue bg-page-2 p-4">
+                    <img src="icons/money.svg" alt="" class="flex size-4">
+                    <div>
+                        <p class="font-semibold text-ink-deep">Request for a refund</h2>
+                        <p class="font-semibold text-text-colour">Call +353 64 835 9917</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mx-auto mt-12 max-w-7xl">
+            <h2 class="text-mobile-heading font-bold text-on-light">
+                Book a flight in three steps
+            </h2>
+            <p class="mt-2 text-lg text-on-light">Have your airports and preferred travel dates in mind before you start.</p>
+
+            <div class="grid grid-cols-1 gap-4 md:grid-cols-3 pt-8">
+                <div class="flex items-center gap-3 border-2 rounded-lg border-blue bg-page-2 p-4">
+                    <div>
+                        <h2 class="font-semibold text-ink-deep">Our help is available</h2>
+                        <p class="font-semibold text-text-colour">Call +353 89 221 7732</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-3 border-2 rounded-lg border-blue bg-page-2 p-4">
+                    <div>
+                        <h2 class="font-semibold text-ink-deep">International flight info</h2>
+                        <p class="font-semibold text-text-colour">Call +353 83 811 5602</p>
+                    </div>
+                </div>
+
+                <div class="flex items-center gap-3 border-2 rounded-lg border-blue bg-page-2 p-4">
+                    <div>
+                        <h2 class="font-semibold text-ink-deep">Request for a refund</h2>
+                        <p class="font-semibold text-text-colour">Call +353 64 835 9917</p>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
         <!--<section class="mx-auto mt-2 max-w-7xl px-6 pb-20">
-
-            <div class="flex max-w-full">
-                <button type="button" class="rounded-t-3xl border-4 border-button-border bg-page-2 px-5 py-3 font-bold text-ink-deep">
-                    Flight 
-                    <img src="icons/plane.svg">
-                </button>
-            </div>
-
-            <form 
-                action="#"
-                method="get"
-                class="rounded-lg border-2 border-button-border bg-page-2 p-4 md:p-6"
-                >
-            
-                <fieldset class="mb-5">
-                    <div class="flex flex-wrap gap-0.5 text-sm text-on-light">
-                        <label class="flex items-center gap-2 rounded-full bg-button-nav px-3 py-2">
-                            Round-Trip?
-                        </label>
-
-                        <label class="flex items-center gap-2 rounded-full bg-button-nav px-3 py-2">
-                            One?
-                        </label>
-
-                        <label class="flex items-center gap-2 rounded-full bg-button-nav px-3 py-2">
-                            Multi City?
-                        </label>
-                    </div>
-                    <h1 class="mb-6 mt-6 text-xl font-bold text-on-light"> Choose your airports</h1>
-                </fieldset>
-
-                <div class="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
-                    <label class=" border-3 rounded-lg flex min-w-0 flex-col gap-1 border-border p-3">
-                        <span class="text-sm text-on-light">Fly from</span>
-                        <input
-                            type="text"
-                            name="from"
-                            placeholder="Find your airport here"
-                            class="w-full min-w-0 text-sm font-bold text-ink-deep focus-visible:outline-2 focus-visible:outline-ink"
-                            />
-                    </label>
-
-                    <label class=" border-3 rounded-lg flex min-w-0 flex-col gap-1 border-border p-3">
-                        <span class="text-sm text-on-light">Fly to</span>
-                        <input
-                            type="text"
-                            name="to"
-                            placeholder="Find your airport here"
-                            class="w-full min-w-0 text-sm font-bold text-ink-deep focus-visible:outline-2 focus-visible:outline-ink"
-                            />
-                    </label>
-                </div>
-
-                    <button type="submit" class="min-h-12 rounded-lg bg-button-border-hover px-8 py-4 text-lg font-bold text-page-2 hover:bg-button-hover focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ink-deep">
-                        Find available dates
-                    </button>
-                </form>
-        </section>
 
         <section class="mx-auto max-w-7xl px-5 pb-12">
 
@@ -135,24 +174,6 @@
                 Stuck or lost?<br>
                 We are here to help
             </p>
-
-            <div class="grid grid-cols-1 gap-4 md:grid-cols-3 pt-24">
-
-                <div class="border-3 rounded-lg border-button-border bg-page-2 p-4">
-                    <h2 class="font-bold text-ink-deep">Our help is available</h2>
-                    <p class="text-sm text-text-colour">Call +353 89 221 7732</p>
-                </div>
-
-                <div class="border-3 rounded-lg border-button-border bg-page-2 p-4">
-                    <h2 class="font-bold text-ink-deep">International flight info</h2>
-                    <p class="text-sm text-text-colour">Call +353 83 811 5602</p>
-                </div>
-
-                <div class="border-3 rounded-lg border-button-border bg-page-2 p-4">
-                    <h2 class="font-bold text-ink-deep">Request for a refund</h2>
-                    <p class="text-sm text-text-colour">Call +353 64 835 9917</p>
-                </div>
-            </div>
         </section>
 
         <section class="w-full bg-page-2">

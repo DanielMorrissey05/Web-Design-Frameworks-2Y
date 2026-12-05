@@ -12,32 +12,41 @@
 
 <body>
 
-    <header class="p-4">
-        <div class="mx-auto flex max-w-5xl flex-col gap-4 md:flex-row md:items-center md:justify-between">
+    <header class="flex w-full flex-col gap-4 px-4 py-4 xl:min-h-20 xl:flex-row xl:py-2 bg-blue">
+        <a class="flex gap-3 items-center ml-28">
+            <h1 class="font-semibold text-on-dark text-3xl md:text-4xl"> D-Fly</h1>
+            <img src="icons/plane.svg" alt="" class="size-12">
+        </a>
 
-            <a href="index.html" class="text-xl font-bold">
-                App
+        <nav class="flex flex-1 flex-wrap gap-8 justify-center items-center">
+            <a href="#" class="flex items-center font-semibold text-on-dark hover:text-button-hover">Home</a>
+            <a href="#" class="flex items-center font-semibold text-on-dark hover:text-button-hover">About Us</a>
+            <a href="#" class="flex items-center font-semibold text-on-dark hover:text-button-hover">Book</a>
+            <a href="#" class="flex items-center font-semibold text-on-dark hover:text-button-hover">Manage</a>
+            <a href="#" class="flex items-center font-semibold text-on-dark hover:text-button-hover">Travel Info</a>
+            <a href="#" class="flex items-center font-semibold text-on-dark hover:text-button-hover">Explore</a>
+
+            <a class="flex items-center gap-2 rounded-md border-2 border-on-dark px-3 py-2 text-on-dark no-underline hover:bg-purple hover:border-button-hover">
+                <p class="font-semibold text-on-dark">Your Account</p>
+                <img src="icons/user.svg" alt="" class="size-6">
             </a>
 
-            <nav class="flex flex-wrap gap-4" aria-label="Main navigation">
-                <a href="index.html" class="rounded py-2 focus-visible:outline-2 focus-visible:outline-offset-2">
-                    Home
-                </a>
-
-                <a href="how-it-works.html" class="rounded py-2 focus-visible:outline-2 focus-visible:outline-offset-2">
-                    How It Works
-                </a>
-
-                <a href="process.html" class="rounded py-2 focus-visible:outline-2 focus-visible:outline-offset-2">
-                    Process
-                </a>
-            </nav>
-
-        </div>
+            <button
+                type="button" data-theme-toggle aria-pressed="false" 
+                class="btn flex items-center gap-2 rounded-md border-2 border-on-dark bg-purple px-3 py-2 text-on-dark hover:bg-on-light hover:border-button-hover">
+                Dark Mode
+            </button>
+        </nav>
     </header>
 
     <main class="mx-auto max-w-5xl p-4">
-        <h1 class="text-3xl font-bold">Our Process</h1>
+        <h1 class="text-3xl font-bold">Everything about my process</h1>
+
+        <h2 class="text-3xl font-bold">My mood board</h2>
+        <a href="">mood board</a>
+        <h2 class="text-3xl font-bold">My UX case study</h2>
+        <h2 class="text-3xl font-bold">My design system</h2>
+        <h2 class="text-3xl font-bold">How it changed</h2>
     </main>
 
     <footer class="p-4">
