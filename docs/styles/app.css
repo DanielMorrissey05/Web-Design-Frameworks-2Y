@@ -26,11 +26,6 @@
       --color-button-hover-2: #CDCDCD;
       --color-highlight: #FDF090;
 
-       /* colour roles */
-      --color-text: var(--color-on-light);
-      --color-background: var(--color-page-1);
-      --color-accent: var(--color-blue);
-
       /* typography */
       --text-h1: 8.5rem;
       --text-h2: 6.75rem;
@@ -49,6 +44,25 @@
       --text-mobile-heading: 1.5rem;
       --text-desktop-heading: 2rem;
       --text-logo: 1.75rem;
+
+      /* colours that don't change in dark */
+      --color-fixed-border: #000000;
+      --color-fixed-page-1: #DEE7F2;
+      --color-fixed-ink: #001AC2;
+      --color-fixed-ink-deep: #000E68;
+      --color-fixed-blue: #0A6CB3;
+      --color-fixed-button-border: #E9E9E9;
+      --color-fixed-purple: #1B115C;
+      --color-fixed-on-light: #16234C;
+      --color-fixed-on-dark: #E2E9FF;
+      --color-fixed-page-2: #FFFFFF;
+      --color-fixed-button-nav: #EDEDED;
+      --color-fixed-button-border-hover: #0D87DE;
+      --color-fixed-button-hover: #0D4A76;
+      --color-fixed-button-disabled: #436D8C;
+      --color-fixed-text-colour: #6672C4;
+      --color-fixed-button-hover-2: #CDCDCD;
+      --color-fixed-highlight: #FDF090;
    }
 
    /* figma dark colours */

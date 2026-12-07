@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My App</title>
+    <title>D-Fly</title>
     <link rel="stylesheet" href="assets/app.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -11,7 +11,6 @@
 </head>
 
 <body>
-
     <!-- D-Fly navbar -->
     <header class="flex w-full gap-4 px-4 py-4 xl:min-h-20 xl:flex-row xl:py-2 bg-blue">
         <a class="flex gap-3 items-center ml-28">
@@ -59,7 +58,7 @@
             </div>
         </section>
 
-        <section class="flex mx-auto md:flex-row max-w-7xl items-start gap-6 px-6 py-3 md:items-center mt-15">
+        <section class="mx-auto md:flex-row max-w-7xl items-start gap-6 px-6 py-3 md:items-center mt-15">
             <img src="assets/passenger.jpg" alt="" class="size-40 rounded-full object-cover md:size-28">
             <div>
                 <h2 class="text-mobile-heading font-bold text-on-light">
@@ -75,6 +74,7 @@
                 <img src="icons/plane.svg" alt="" class="size-7 ml-12">
             </button>
 
+            <!--The flight booking form section-->
             <form action="#" class="rounded-sm border-button-border bg-page-2 p-4 md:p-6 w-full">
                 <fieldset>
                     <div class="flex flex-wrap gap-0.5 text-lg font-bold text-on-light">
@@ -103,6 +103,7 @@
             </form>
         </section>
 
+        <!--Section of phone numbers for help-->
         <section class="mx-auto mt-12 max-w-7xl">
             <h2 class="text-mobile-heading font-bold text-on-light">
                 Talk to D-Fly
@@ -110,32 +111,33 @@
             <p class="mt-2 text-lg text-on-light">Choose the phone number for the help you need.</p>
 
             <div class="grid grid-cols-1 gap-4 md:grid-cols-3 pt-8">
-                <div class="flex items-center gap-3 border-2 rounded-lg border-blue bg-page-2 p-4">
+                <div class="flex items-center gap-3 border-2 rounded-lg border-blue bg-page-2 p-4 hover:bg-blue">
                     <img src="icons/chat.svg" alt="" class="flex size-9">
                     <div>
-                        <p class="font-semibold text-ink-deep">Our help is available</p>
-                        <p class="font-semibold text-text-colour">Call +353 89 221 7732</p>
+                        <p class="font-semibold text-ink-deep hover:text-on-dark">Our help is available</p>
+                        <p class="font-semibold text-text-colour hover:text-on-dark">Call +353 89 221 7732</p>
                     </div>
                 </div>
 
-                <div class="flex items-center gap-3 border-2 rounded-lg border-blue bg-page-2 p-4">
+                <div class="flex items-center gap-3 border-2 rounded-lg border-blue bg-page-2 hover:bg-blue p-4">
                     <img src="icons/plane2.svg" alt="" class="flex size-9">
                     <div>
-                        <p class="font-semibold text-ink-deep">International flight info</p>
-                        <p class="font-semibold text-text-colour">Call +353 83 811 5602</p>
+                        <p class="font-semibold text-ink-deep hover:text-on-dark">International flight info</p>
+                        <p class="font-semibold text-text-colour hover:text-on-dark">Call +353 83 811 5602</p>
                     </div>
                 </div>
 
-                <div class="flex items-center gap-3 border-2 rounded-lg border-blue bg-page-2 p-4">
+                <div class="flex items-center gap-3 border-2 rounded-lg border-blue bg-page-2 hover:bg-blue p-4">
                     <img src="icons/money.svg" alt="" class="flex size-9">
                     <div>
-                        <p class="font-semibold text-ink-deep">Request for a refund</p>
-                        <p class="font-semibold text-text-colour">Call +353 64 835 9917</p>
+                        <p class="font-semibold text-ink-deep hover:text-on-dark">Request for a refund</p>
+                        <p class="font-semibold text-text-colour hover:text-on-dark">Call +353 64 835 9917</p>
                     </div>
                 </div>
             </div>
         </section>
 
+        <!--Section explaining steps for booking-->
         <section class="mx-auto mt-12 max-w-7xl">
             <h2 class="text-mobile-heading font-bold text-on-light">
                 Book a flight in three steps
@@ -167,102 +169,45 @@
         </section>
 
         <section class="mx-auto mt-12 max-w-7xl">
-
-        </section>
-    </main>
-        <!--<section class="mx-auto mt-2 max-w-7xl px-6 pb-20">
-
-        <section class="mx-auto max-w-7xl px-5 pb-12">
-
-            <p class="mt-20 text-lg text-on-light">
-                Stuck or lost?<br>
-                We are here to help
-            </p>
-        </section>
-
-        <section class="w-full bg-page-2">
-
-            <div class="mx-auto max-w-7xl px-6 py-8">               
-                <h2 class="text-mobile-heading font-bold text-on-light py-20">
-                    Explore newest deals and offers
+            <div class="rounded-sm border-button-border bg-page-2 p-4 md:p-6 w-full">
+                <h2 class="text-mobile-heading font-bold text-on-light">
+                Before you fly
                 </h2>
 
-                <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
-                    <div class="border-4 rounded-lg border-button-border bg-page-2 p-4">
-                        <img
-                            src="assets/edinburgh.avif"
-                        >
-                        <h3 class="font-bold text-on-light">Dublin to Edinburgh</h3>
-                        <div class="py-6">
-                            <p class="text-sm text-on-light">15, Nov - 23, Nov</p>
-                            <p class="text-sm text-on-light">Priced at €90</p>
-                        </div>
-
-                        <button
-                            type="button"
-                            class="rounded-lg bg-blue px-3 py-3 text-sm font-semibold text-on-dark hover:bg-button-hover"
-                        >
-                        Book Now
-                        </button>
+                <div class="grid grid-cols-1 gap-4 md:grid-cols-2 pt-8">
+                    <div class="rounded-lg bg-page-1 p-4">
+                        <img src="assets/airport-assistance.png" alt="" class="p-2">
+                        <img src="icons/assistance.svg" alt="" class="">
+                        <h3 class="font-semibold text-lg text-on-light py-4">Ask about airport assistance</h3>
+                        <p class="font-medium text-on-light">If you need help walking through the airport or <br> boarding, contact your airline or airport before <br> you travel.</p>
                     </div>
 
-                    <div class="border-4 rounded-lg border-button-border bg-page-2 p-4">
-                        <img
-                            src="assets/la.jpg"
-                        >
-                        <h3 class="font-bold text-ink-deep">Dublin to Los Angeles</h3>
-                        <div class="py-6">
-                            <p class="text-sm text-on-light">12, Jan - 25, Jan</p>
-                            <p class="text-sm text-on-light">Priced at €260</p>
-                        </div>
-
-                        <button
-                            type="button"
-                            class="rounded-lg bg-blue px-3 py-3 text-sm font-semibold text-on-dark hover:bg-button-hover">
-                        Book Now
-                        </button>
-                    </div>
-
-                    <div class="border-4 rounded-lg border-button-border bg-page-2 p-4">
-                        <img
-                            src="assets/amsterdam.webp"
-                        >
-                        <h3 class="font-bold text-ink-deep">Dublin to Amsterdam</h3>
-                        <div class="py-6">
-                            <p class="text-sm text-on-light">3, Dec - 9, Dec</p>
-                            <p class="text-sm text-on-light">Priced at €115</p>
-                        </div>
-
-                        <button
-                            type="button"
-                            class="rounded-lg bg-blue px-3 py-3 text-sm font-semibold text-on-dark hover:bg-button-hover"
-                        >
-                        Book Now
-                        </button>
-                    </div>
-
-                    <div class="border-4 rounded-lg border-button-border bg-page-2 p-4">
-                        <img
-                            src="assets/Marbella.jpg"
-                        >
-                        <h3 class="font-bold text-ink-deep">Dublin to Marbella</h3>
-                        <div class="py-6">
-                            <p class="text-sm text-on-light">11, Feb - 20, Feb</p>
-                            <p class="text-sm text-on-light">Priced at €200</p>
-                        </div>
-
-                        <button
-                            type="button"
-                            class="rounded-lg bg-blue px-3 py-3 text-sm font-semibold text-on-dark hover:bg-button-hover"
-                        >
-                        Book Now
-                        </button>
+                    <div class="rounded-lg bg-page-1 p-4">
+                        <img src="assets/flight-packing.png" alt="" class="p-2">
+                        <img src="icons/luggage.svg" alt="" class="">
+                        <h3 class="font-semibold text-lg text-on-light py-4">Check what to pack</h3>
+                        <p class="font-medium text-on-light">Check your airline’s baggage allowance and <br> keep important documents and essential <br> medication close at hand.</p>
                     </div>
                 </div>
             </div>
         </section>
-            
-            <section class="w-full bg-page-1">
+
+        <section class="mx-auto mt-12 max-w-7xl">
+            <h2 class="text-mobile-heading font-bold text-on-light">Common questions</h2>
+
+            <div class="flex md:flex-row max-w-7xl items-center rounded-sm border-button-border bg-page-2 p-4 md:p-6">
+                <h3 class="font-semibold text-lg text-on-light py-4">What is a round-trip?</h3>
+                <p class="font-medium text-on-light">A round trip includes a flight to your destination and a flight back to where you started.</p>
+
+                <h3 class="font-semibold text-lg text-on-light py-4">What should I have ready?</h3>
+                <p class="font-medium text-on-light">Have your departure airport, destination, and preferred dates ready. Check the names on your travel documents before you book.</p>
+
+                <h3 class="font-semibold text-lg text-on-light py-4">Who can I call for help?</h3>
+                <p class="font-medium text-on-light">For general help, call +353 89 221 7732. The support section above also lists separate numbers for international flight information and refunds.</p>
+            </div>
+        </section>
+    </main>
+        <!--<section class="mx-auto mt-2 max-w-7xl px-6 pb-20">
                 <div class="mx-auto max-w-7xl px-6 py-2"> 
                     <div class="mb-6 flex flex-wrap items-center justify-between gap-4">
                         <h2 class="text-mobile-heading font-bold text-on-light py-20">
@@ -311,10 +256,8 @@
                         </div>
                     </div>
                 </div>
-            </section>
-    </main> -->
+            </section>-->
     <footer class="flex w-full px-4 py-4 xl:min-h-20 xl:flex-row xl:py-2 bg-blue">
-
     </footer>
     <script src="assets/theme.js" defer></script>
 </body>
