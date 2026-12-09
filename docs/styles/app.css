@@ -4,6 +4,8 @@
 /* Your site's design tokens go in an @theme block here, from your own Figma
    variables. That is week 7. Until then this file only imports Tailwind. */
 
+   
+
    @theme {
       --color-*: initial;
       
@@ -85,3 +87,8 @@
       --color-button-hover-2: #CDCDCD;
       --color-highlight: #FDF090;
       }
+
+
+   .nav-btn {
+  @apply py-2 px-6 rounded-md items-center font-semibold text-on-dark hover:text-button-hover
+}

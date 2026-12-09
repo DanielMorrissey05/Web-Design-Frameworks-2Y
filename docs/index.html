@@ -12,8 +12,45 @@
 
 <body>
     <!-- D-Fly navbar -->
-    <header class="flex w-full gap-4 px-4 py-4 xl:min-h-20 xl:flex-row xl:py-2 bg-blue">
-        <a class="flex gap-3 items-center ml-28">
+    <header class="w-full gap-4 px-4 py-4 xl:min-h-20 xl:flex-row xl:py-2 bg-blue">
+        <div class="flex align-center justify-between">
+            <a class="flex gap-3 items-center xl:ml-28">
+                <h1 class="font-semibold text-on-dark text-3xl md:text-4xl"> D-Fly</h1>
+                <img src="icons/plane.svg" alt="" class="size-12">
+            </a>
+              <a class="flex items-center gap-2 rounded-md border-2 border-on-dark px-3 py-2 text-on-dark no-underline hover:bg-purple hover:border-button-hover">
+                    <p class="font-semibold text-on-dark">Your Account</p>
+                    <img src="icons/user.svg" alt="" class="size-6">
+                </a>
+        </div>
+
+        <nav class="flex flex-1 flex-wrap mt-6 justify-center items-center">
+            <a href="#" class="nav-btn bg-purple">Home</a>
+            <a href="#" class=" nav-btn hidden">About Us</a>
+            <a href="#" class="nav-btn">Book</a>
+            <a href="#" class="nav-btn">Manage</a>
+            <a href="#" class="hidden nav-btn">Travel Info</a>
+            <a href="#" class="hidden nav-btn">Explore</a>
+
+          
+
+            <button
+                type="button" data-theme-toggle aria-pressed="false" 
+                class="hidden btn flex items-center gap-2 rounded-md border-2 border-on-dark bg-purple px-3 py-2 text-on-dark hover:bg-on-light hover:border-button-hover">
+                Dark Mode
+            </button>
+        </nav>
+        <script>
+            try {
+                var saved = localStorage.getItem("theme");
+                document.documentElement.dataset.theme = saved === "dark" ? "dark" : "light";
+                } catch (e) {
+                document.documentElement.dataset.theme = "light";
+            }
+        </script>
+    </header>
+    <!-- <header class="flex w-full gap-4 px-4 py-4 xl:min-h-20 xl:flex-row xl:py-2 bg-blue">
+        <a class="flex gap-3 items-center xl:ml-28">
             <h1 class="font-semibold text-on-dark text-3xl md:text-4xl"> D-Fly</h1>
             <img src="icons/plane.svg" alt="" class="size-12">
         </a>
@@ -45,7 +82,7 @@
                 document.documentElement.dataset.theme = "light";
             }
         </script>
-    </header>
+    </header> -->
 
     <!-- Hero Screen -->
     <main class="bg-page-1">
@@ -195,15 +232,21 @@
         <section class="mx-auto mt-12 max-w-7xl">
             <h2 class="text-mobile-heading font-bold text-on-light">Common questions</h2>
 
-            <div class="flex md:flex-row max-w-7xl items-center rounded-sm border-button-border bg-page-2 p-4 md:p-6">
-                <h3 class="font-semibold text-lg text-on-light py-4">What is a round-trip?</h3>
-                <p class="font-medium text-on-light">A round trip includes a flight to your destination and a flight back to where you started.</p>
+            <div class="flex flex-col gap-8 xl:flex-row max-w-7xl items-center rounded-sm border-button-border bg-page-2 p-4 md:p-6">
+                <div class="lg:flex">
+                    <h3 class="font-semibold text-lg text-on-light ">What is a round-trip?</h3>
+                    <p class="font-medium text-on-light">A round trip includes a flight to your destination and a flight back to where you started.</p>
+                </div>
 
-                <h3 class="font-semibold text-lg text-on-light py-4">What should I have ready?</h3>
-                <p class="font-medium text-on-light">Have your departure airport, destination, and preferred dates ready. Check the names on your travel documents before you book.</p>
+                <div class="lg:flex">
+                    <h3 class="font-semibold text-lg text-on-light ">What should I have ready?</h3>
+                    <p class="font-medium text-on-light">Have your departure airport, destination, and preferred dates ready. Check the names on your travel documents before you book.</p>
+                </div>
 
-                <h3 class="font-semibold text-lg text-on-light py-4">Who can I call for help?</h3>
-                <p class="font-medium text-on-light">For general help, call +353 89 221 7732. The support section above also lists separate numbers for international flight information and refunds.</p>
+                <div class="lg:flex">
+                    <h3 class="font-semibold text-lg text-on-light ">Who can I call for help?</h3>
+                    <p class="font-medium text-on-light">For general help, call +353 89 221 7732. The support section above also lists separate numbers for international flight information and refunds.</p>
+                </div>
             </div>
         </section>
     </main>
