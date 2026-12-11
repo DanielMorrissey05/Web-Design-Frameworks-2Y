@@ -315,9 +315,6 @@
   .flex-col {
     flex-direction: column;
   }
-  .flex-row {
-    flex-direction: row;
-  }
   .flex-wrap {
     flex-wrap: wrap;
   }
@@ -360,8 +357,8 @@
   .gap-8 {
     gap: calc(var(--spacing) * 8);
   }
-  .gap-88 {
-    gap: calc(var(--spacing) * 88);
+  .overflow-hidden {
+    overflow: hidden;
   }
   .rounded {
     border-radius: 0.25rem;
@@ -404,6 +401,10 @@
     border-style: var(--tw-border-style);
     border-width: 4px;
   }
+  .border-b {
+    border-bottom-style: var(--tw-border-style);
+    border-bottom-width: 1px;
+  }
   .border-blue {
     border-color: var(--color-blue);
   }
@@ -412,6 +413,9 @@
   }
   .border-on-dark {
     border-color: var(--color-on-dark);
+  }
+  .border-b-button-border {
+    border-bottom-color: var(--color-button-border);
   }
   .bg-blue {
     background-color: var(--color-blue);
@@ -585,9 +589,6 @@
     outline-offset: 2px;
   }
   @media (width >= 40rem) {
-    .sm\:flex {
-      display: flex;
-    }
     .sm\:h-auto {
       height: auto;
     }
@@ -610,9 +611,6 @@
     }
   }
   @media (width >= 48rem) {
-    .md\:flex {
-      display: flex;
-    }
     .md\:size-28 {
       width: calc(var(--spacing) * 28);
       height: calc(var(--spacing) * 28);
@@ -626,6 +624,9 @@
     .md\:grid-cols-3 {
       grid-template-columns: repeat(3, minmax(0, 1fr));
     }
+    .md\:grid-cols-\[30\%_70\%\] {
+      grid-template-columns: 30% 70%;
+    }
     .md\:flex-row {
       flex-direction: row;
     }
@@ -638,15 +639,15 @@
     .md\:p-6 {
       padding: calc(var(--spacing) * 6);
     }
+    .md\:px-6 {
+      padding-inline: calc(var(--spacing) * 6);
+    }
     .md\:text-4xl {
       font-size: var(--text-4xl);
       line-height: var(--tw-leading, var(--text-4xl--line-height));
     }
   }
   @media (width >= 64rem) {
-    .lg\:flex {
-      display: flex;
-    }
     .lg\:grid-cols-2 {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
@@ -657,9 +658,6 @@
   @media (width >= 80rem) {
     .xl\:ml-28 {
       margin-left: calc(var(--spacing) * 28);
-    }
-    .xl\:flex {
-      display: flex;
     }
     .xl\:min-h-20 {
       min-height: calc(var(--spacing) * 20);
