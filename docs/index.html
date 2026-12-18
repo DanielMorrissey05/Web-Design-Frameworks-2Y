@@ -132,7 +132,7 @@
                             <input type="text" name="to" placeholder="Choose an airport" class="w-full text-lg font-bold text-button-hover"/>
                         </label>
 
-                        <button type="submit" class="min-h-12 rounded-xl bg-blue px-6 py-8 text-2xl font-bold text-page-2 hover:bg-button-hover">
+                        <button type="submit" class="min-h-12 rounded-xl bg-blue px-6 py-8 text-2xl font-bold text-page-2 hover:bg-button-hover sm:col-span-2 lg:col-span-1 lg:col-start-4">
                             Find available dates
                         </button>
                     </div>
@@ -141,7 +141,7 @@
         </section>
 
         <!--Section of phone numbers for help-->
-        <section class="mx-auto mt-12 max-w-7xl">
+        <section class="mx-auto mt-12 max-w-7xl px-6">
             <h2 class="text-mobile-heading font-bold text-on-light">
                 Talk to D-Fly
             </h2>
@@ -175,7 +175,7 @@
         </section>
 
         <!--Section explaining steps for booking-->
-        <section class="mx-auto mt-12 max-w-7xl">
+        <section class="mx-auto mt-12 max-w-7xl px-6">
             <h2 class="text-mobile-heading font-bold text-on-light">
                 Book a flight in three steps
             </h2>
@@ -205,7 +205,8 @@
             </div>
         </section>
 
-        <section class="mx-auto mt-12 max-w-7xl">
+        <!--Before you fly cards-->
+        <section class="mx-auto mt-12 max-w-7xl px-6">
             <div class="rounded-xl border-button-border bg-page-2 p-4 md:p-6 w-full">
                 <h2 class="text-mobile-heading font-bold text-on-light">
                 Before you fly
@@ -229,7 +230,7 @@
             </div>
         </section>
 
-        <section class="mx-auto mt-12 max-w-7xl">
+        <section class="mx-auto mt-12 max-w-7xl px-6">
             <h2 class="text-mobile-heading font-bold text-on-light">Common questions</h2>
 
             <div class="overflow-hidden rounded-xl border bg-page-2 border-button-border">
@@ -251,46 +252,29 @@
         </section>
 
         <section class="mx-auto mt-2 max-w-7xl px-6 pb-20">
-                <div class="mx-auto max-w-7xl px-6 py-2"> 
-                    <div class="mb-6 flex flex-wrap items-center justify-between gap-4">
-                        <h2 class="text-mobile-heading font-bold text-on-light py-20">
-                        D-Fly Updates
-                        </h2>            
-                    <div class="grid grid-cols-1 gap-4 lg:grid-cols-2">
-                        <div class="flex flex-col gap-3 rounded-xl border-4 border-button-border bg-page-2 p-3 sm:flex-row">
-                            <img
-                                src="assets/city.jpg"
-                                class="h-56 w-full rounded-xl object-cover sm:h-auto sm:w-[45%] sm:shrink-0"
-                            >
-                            <div class="flex min-0-w flex-1 flex-col items-start gap-2">
-                                <h3 class="text-xl font-bold text-on-light">Navigation of certain city accommodation made 50% easier.</h3>
-                                <p class="text-sm text-on-light">Recent feedback helped navigation design increase in user-friendly design.</p>
-                                <button 
-                                    type="button"
-                                    class="mt-auto rounded-md bg-blue px-3 py-2 text-sm font-semibold text-page-2 hover:bg-button-hover">
-                                    Read more
-                                </button>
-                            </div>
+            <div class="w-full py-2"> 
+                <h2 class="mt-6 text-mobile-heading font-bold text-on-light">D-Fly Updates</h2>            
+                <div class="grid grid-cols-1 gap-4 lg:grid-cols-2">
+                    <div class="flex flex-col overflow-hidden rounded-xl bg-page-2">
+                        <img src="assets/city.jpg" class="h-48 w-full object-cover">
+                        <div class="flex min-w-0 flex-1 flex-col items-start gap-2 p-4">
+                            <h3 class="text-xl font-bold text-on-light">Navigation of certain city accommodation <br> made 50% easier.</h3>
+                            <p class="text-sm text-on-light mb-4">Recent feedback helped navigation design increase in <br> user-friendly design.</p>
+                            <button type="button" class="mt-auto rounded-md bg-blue px-3 py-2 text-sm font-semibold text-page-2 hover:bg-button-hover">Read more</button>
                         </div>
+                    </div>
 
-                        <div class="flex flex-col gap-3 rounded-xl border-4 border-button-border bg-page-2 p-3 sm:flex-row">
-                            <img
-                                src="assets/security.jpg"
-                                class="h-56 w-full rounded-xl object-cover sm:h-auto sm:w-[45%] sm:shrink-0">
-                            <div class="flex min-0-w flex-1 flex-col items-start gap-2">
-                                <h3 class="text-xl font-bold text-on-light">Navigation of certain city accommodation made 50% easier.</h3>
-                                <p class="text-sm text-on-light">Recent feedback helped navigation design increase in user-friendly design.</p>
-                                <button 
-                                    type="button"
-                                    class="mt-auto rounded-md bg-blue px-3 py-2 text-sm font-semibold text-page-2 hover:bg-button-hover"
-                                >
-                                Read more
-                                </button>
-                            </div>
+                    <div class="flex flex-col overflow-hidden rounded-xl bg-page-2">
+                        <img src="assets/security.jpg" class="h-48 w-full object-cover">
+                        <div class="flex min-w-0 flex-1 flex-col items-start gap-2 p-4">
+                            <h3 class="text-xl font-bold text-on-light">Navigation of certain city accommodation made 50% easier.</h3>
+                            <p class="text-sm text-on-light mb-4">Recent feedback helped navigation design increase in user-friendly design.</p>
+                            <button type="button" class="mt-auto rounded-md bg-blue px-3 py-2 text-sm font-semibold text-page-2 hover:bg-button-hover">Read more</button>
                         </div>
                     </div>
                 </div>
-            </section>
+            </div>
+        </section>
     </main>
     <footer class="flex w-full px-4 py-4 xl:min-h-20 xl:flex-row xl:py-2 bg-blue">
     </footer>
