@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My App</title>
+    <title>How it works</title>
     <link rel="stylesheet" href="assets/app.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,37 +12,67 @@
 
 <body>
 
-    <header class="p-4">
-        <div class="mx-auto flex max-w-5xl flex-col gap-4 md:flex-row md:items-center md:justify-between">
+    <header class="flex w-full flex-col items-center gap-4 bg-blue px-4 py-4 xl:min-h-20 xl:flex-row xl:py-2">
+        <a class="flex shrink-0 items-center gap-3 xl:ml-28">
+            <h1 class="font-semibold text-fixed-on-dark text-3xl md:text-4xl"> D-Fly</h1>
+            <img src="icons/plane.svg" alt="" class="size-12">
+        </a>
 
-            <a href="index.html" class="text-xl font-bold">
-                App
+        <nav class="grid w-full grid-cols-3 items-center gap-x-3 gap-y-4 text-center xl:flex xl:flex-1 xl:flex-wrap xl:justify-center xl:gap-8">
+            <a href="#" class="flex items-center font-semibold text-fixed-on-dark hover:text-fixed-button-hover">Home</a>
+            <a href="#" class="flex items-center font-semibold text-fixed-on-dark hover:text-fixed-button-hover">About Us</a>
+            <a href="#" class="flex items-center font-semibold text-fixed-on-dark hover:text-fixed-button-hover">Book</a>
+            <a href="#" class="flex items-center font-semibold text-fixed-on-dark hover:text-fixed-button-hover">Manage</a>
+            <a href="#" class="flex items-center font-semibold text-fixed-on-dark hover:text-fixed-button-hover">Travel Info</a>
+            <a href="#" class="flex items-center font-semibold text-fixed-on-dark hover:text-fixed-button-hover">Explore</a>
+
+            <a class="flex items-center gap-2 rounded-md border-2 border-fixed-on-dark px-3 py-2 text-fixed-on-dark no-underline hover:bg-purple hover:border-fixed-button-hover col-span-2 justify-center xl:col-span-1">
+                <p class="font-semibold text-fixed-on-dark">Your Account</p>
+                <img src="icons/user.svg" alt="" class="size-6">
             </a>
 
-            <nav class="flex flex-wrap gap-4" aria-label="Main navigation">
-                <a href="index.html" class="rounded py-2 focus-visible:outline-2 focus-visible:outline-offset-2">
-                    Home
-                </a>
-
-                <a href="how-it-works.html" class="rounded py-2 focus-visible:outline-2 focus-visible:outline-offset-2">
-                    How It Works
-                </a>
-
-                <a href="process.html" class="rounded py-2 focus-visible:outline-2 focus-visible:outline-offset-2">
-                    Process
-                </a>
-            </nav>
-
-        </div>
+            <button
+                type="button" data-theme-toggle aria-pressed="false" 
+                class="btn flex items-center gap-2 rounded-md border-2 border-fixed-on-dark bg-purple px-3 py-2 text-fixed-on-dark hover:bg-fixed-on-light hover:border-fixed-button-hover justify-center">
+                Dark Mode
+            </button>
+        </nav>
     </header>
 
+    <!--How it works (Each section)-->
     <main class="mx-auto max-w-5xl p-4">
-        <h1 class="text-3xl font-bold">How It Works</h1>
+        <!--Navbar-->
+        <h1 class="text-3xl font-bold text-ink">Navbar and Dark Mode</h1>
+        <p class="text-sm text-on-light mb-4">The way my navbar works is that it displays links using flexbox and grid. xl:flex-row is for desktop positioning and on mobile, flex col and grid col place the logo on top and the links in columns. The links also have their own hover effects. There is also a dark mode button that uses data theme toggle connected to a js file and dark mode colour tokens that affects certain colour and text. I added fixed colour tokens too for colours that should stay the same.</p>
+
+        <h1 class="text-3xl font-bold text-ink">Hero</h1>
+        <p class="text-sm text-on-light mb-4">I used a background image with bg cover and bg center to ensure the image fills the screen and stays centered. Then I placed a yellow rounded container within that displays text to improve readability. The height will change depending on screen size.</p>
+
+        <h1 class="text-3xl font-bold text-ink">Flight Booking Form</h1>
+        <p class="text-sm text-on-light mb-4">I designed the flight booking form using grid. I used grid cols 3 to keep the three trip types in one row on mobile. The airport fields stack vertically on mobile and horizontally on desktop.</p>
+
+        <h1 class="text-3xl font-bold text-ink">Support Numbers</h1>
+        <p class="text-sm text-on-light mb-4">The support and numbers section uses grid to display horizontally on desktop and vertically on mobile. Flexbox positions the icons beside the text. I also used group and group hover so that both pieces of text will change colour at the same time when hovered.</p>
+
+        <h1 class="text-3xl font-bold text-ink">Book in Three Steps</h1>
+        <p class="text-sm text-on-light mb-4">These three cards contaning icons, images and descriptions use grid so they're evenly spaced and consistently horizontal. On mobile they will show as vertical.</p>
+
+        <h1 class="text-3xl font-bold text-ink">Before you fly</h1>
+        <p class="text-sm text-on-light mb-4">These two cards I made are placed in a large rounded container using md:grid-cols-2 that displays the two cards horizontally on desktop while grid-cols-1 stacks them.</p>
+
+        <h1 class="text-3xl font-bold text-ink">Common Questions</h1>
+        <p class="text-sm text-on-light mb-4">This rounded container uses grid that separates the questions from their answers. On desktop, questions occupy 30% and answers occupy 70%. On mobile, the questions appear above the answers. I also used border-b-3 so the lines are thicker.</p>
+
+        <h1 class="text-3xl font-bold text-ink">News Section</h1>
+        <p class="text-sm text-on-light mb-4">The news cards use grid so they'll display beside each other on desktop and flexbox psoitions the images above the text. The object-cover keeps the images consistent in size while mt-auto helps align the read buttons on the bottom of the cards. They will also appear vertical on mobile.</p>
     </main>
 
-    <footer class="p-4">
-        <div class="mx-auto max-w-5xl">
-            <p>My App</p>
+    <footer class="flex w-full px-4 py-4 xl:min-h-20 xl:flex-row xl:py-2 bg-blue">
+        <div class="flex flex-col gap-3 xl:ml-28">
+            <h1 class="font-semibold text-fixed-on-dark text-3xl md:text-4xl"> D-Fly</h1>
+            <p class="text-sm text-fixed-on-dark mb-4">Flight booking and travel information.</p>
+            <a href="index.html" class="text-sm mb-4 font-semibold text-fixed-on-dark hover:text-fixed-button-hover">Index</a>
+            <a href="process.html" class="text-sm mb-4 font-semibold text-fixed-on-dark hover:text-fixed-button-hover">My Process</a>
         </div>
     </footer>
 
